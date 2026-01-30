@@ -1,0 +1,28 @@
+.{
+    .name = .libmypaint,
+    .version = "2.0.0",
+    .minimum_zig_version = "0.15.1",
+    .fingerprint = 0x1d4b1e97a3b56cb0,
+    .dependencies = .{
+        .libmypaint = .{
+            .url = "https://github.com/sweetbbak/libmypaint/archive/0ab21c026e067b250376697d7cdcde353a27bd66.zip",
+            .hash = "N-V-__8AAIXeRgDdp71ZHbPuLGcdJOwv_kwvotoxmuhHiiRb",
+            // .path = "libmypaint",
+            // .url = "https://github.com/mypaint/libmypaint/archive/refs/heads/master.zip", // https://github.com/mypaint/libmypaint/commit/4ea0843d503c74fbbc95d96897f59bcff006a4f4
+            // .hash = "N-V-__8AAKRDRgA3IOnSisn-UYDJpdgKxImfHEMcuH9Wt8_F",
+        },
+        .jsonc = .{
+            .url = "git+https://github.com/allyourcodebase/json-c?ref=master#3f38d48942f199d7065ac53b7f398352a3f9a1ef",
+            .hash = "jsonc-0.18.0-DbRvtlMdAAB6907Xw8M9RtnPkY7v4Gonf1LKMszEFZjG",
+        },
+    },
+    .paths = .{
+        "libmypaint",
+        "LICENSE",
+        "README.md",
+        "config.h.in",
+        "config.h",
+        "build.zig",
+        "build.zig.zon",
+    },
+}
